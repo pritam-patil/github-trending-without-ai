@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T06:11:36Z",
+  "generated_at": "2026-12-05T14:36:21Z",
   "criteria": {
     "min_stars": 100,
     "days_back": 7,
@@ -46,9 +46,9 @@
       "full_name": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
-      "stars": 502867,
+      "stars": 503055,
       "language": "Python",
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-04",
       "created_at": "2016-03-20",
       "previous_rank": 1
     },
@@ -57,9 +57,9 @@
       "full_name": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 459906,
+      "stars": 459939,
       "language": "TypeScript",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2014-12-24",
       "previous_rank": 2
     },
@@ -68,7 +68,7 @@
       "full_name": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 403169,
+      "stars": 403252,
       "language": "Python",
       "updated_at": "2026-12-03",
       "created_at": "2013-10-11",
@@ -79,9 +79,9 @@
       "full_name": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "stars": 373293,
+      "stars": 373342,
       "language": "TypeScript",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2017-03-15",
       "previous_rank": 4
     },
@@ -90,451 +90,440 @@
       "full_name": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 342974,
+      "stars": 343376,
       "language": "Unknown",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2015-06-01",
       "previous_rank": 5
     },
     {
       "rank": 6,
-      "full_name": "vinta/awesome-python",
-      "url": "https://github.com/vinta/awesome-python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 337849,
-      "language": "Python",
-      "updated_at": "2026-11-28",
-      "created_at": "2014-06-27",
-      "previous_rank": 6
-    },
-    {
-      "rank": 7,
       "full_name": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "Curated list of project-based tutorials",
-      "stars": 291001,
+      "stars": 291054,
       "language": "Python",
       "updated_at": "2026-11-30",
       "created_at": "2017-04-12",
       "previous_rank": 7
     },
     {
-      "rank": 8,
+      "rank": 7,
       "full_name": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
       "description": "Linux kernel source tree",
-      "stars": 257395,
+      "stars": 257175,
       "language": "C",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2011-09-04",
       "previous_rank": 8
     },
     {
-      "rank": 9,
+      "rank": 8,
       "full_name": "react/react",
       "url": "https://github.com/react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252725,
+      "stars": 252421,
       "language": "JavaScript",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2013-05-24",
       "previous_rank": 9
     },
     {
-      "rank": 10,
+      "rank": 9,
       "full_name": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
-      "stars": 212732,
+      "stars": 213058,
       "language": "Python",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2020-10-26",
       "previous_rank": 10
     },
     {
-      "rank": 11,
+      "rank": 10,
       "full_name": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
-      "stars": 197443,
+      "stars": 197665,
       "language": "Go",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2014-07-06",
       "previous_rank": 11
     },
     {
-      "rank": 12,
+      "rank": 11,
       "full_name": "microsoft/vscode",
       "url": "https://github.com/microsoft/vscode",
       "description": "Visual Studio Code",
-      "stars": 195739,
+      "stars": 195419,
       "language": "TypeScript",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2015-09-03",
       "previous_rank": 12
     },
     {
-      "rank": 13,
+      "rank": 12,
       "full_name": "ohmyzsh/ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "stars": 191121,
+      "stars": 191140,
       "language": "Shell",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2009-08-28",
+      "previous_rank": 13
+    },
+    {
+      "rank": 13,
+      "full_name": "flutter/flutter",
+      "url": "https://github.com/flutter/flutter",
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "stars": 181610,
+      "language": "Dart",
+      "updated_at": "2026-12-05",
+      "created_at": "2015-03-06",
       "previous_rank": 14
     },
     {
       "rank": 14,
-      "full_name": "flutter/flutter",
-      "url": "https://github.com/flutter/flutter",
-      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-      "stars": 181592,
-      "language": "Dart",
+      "full_name": "github/gitignore",
+      "url": "https://github.com/github/gitignore",
+      "description": "A collection of useful .gitignore templates",
+      "stars": 176499,
+      "language": "Unknown",
       "updated_at": "2026-12-04",
-      "created_at": "2015-03-06",
-      "previous_rank": 16
+      "created_at": "2010-11-08",
+      "previous_rank": null
     },
     {
       "rank": 15,
       "full_name": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "stars": 175137,
+      "stars": 175142,
       "language": "JavaScript",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-05",
       "created_at": "2011-07-29",
-      "previous_rank": 17
+      "previous_rank": 15
     },
     {
       "rank": 16,
       "full_name": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 162356,
+      "stars": 162646,
       "language": "TypeScript",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2023-11-21",
-      "previous_rank": 18
+      "previous_rank": 16
     },
     {
       "rank": 17,
       "full_name": "Genymobile/scrcpy",
       "url": "https://github.com/Genymobile/scrcpy",
       "description": "Display and control your Android device",
-      "stars": 156521,
+      "stars": 156631,
       "language": "C",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2017-11-21",
-      "previous_rank": 19
+      "previous_rank": 17
     },
     {
       "rank": 18,
       "full_name": "iptv-org/iptv",
       "url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stars": 145656,
+      "stars": 145779,
       "language": "TypeScript",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2018-11-14",
-      "previous_rank": 20
+      "previous_rank": 18
     },
     {
       "rank": 19,
       "full_name": "ripienaar/free-for-dev",
       "url": "https://github.com/ripienaar/free-for-dev",
       "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-      "stars": 144763,
+      "stars": 144847,
       "language": "HTML",
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-04",
       "created_at": "2015-03-18",
-      "previous_rank": 21
+      "previous_rank": 19
     },
     {
       "rank": 20,
       "full_name": "vercel/next.js",
       "url": "https://github.com/vercel/next.js",
       "description": "The React Framework",
-      "stars": 143965,
+      "stars": 143961,
       "language": "JavaScript",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2016-10-05",
-      "previous_rank": 22
+      "previous_rank": 20
     },
     {
       "rank": 21,
       "full_name": "microsoft/PowerToys",
       "url": "https://github.com/microsoft/PowerToys",
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "stars": 141764,
+      "stars": 141801,
       "language": "C",
       "updated_at": "2026-12-04",
       "created_at": "2019-05-01",
-      "previous_rank": 23
+      "previous_rank": 21
     },
     {
       "rank": 22,
-      "full_name": "ytdl-org/youtube-dl",
-      "url": "https://github.com/ytdl-org/youtube-dl",
-      "description": "Command-line program to download videos from YouTube.com and other video sites",
-      "stars": 141728,
-      "language": "Python",
-      "updated_at": "2026-11-28",
-      "created_at": "2010-10-31",
-      "previous_rank": 24
-    },
-    {
-      "rank": 23,
       "full_name": "golang/go",
       "url": "https://github.com/golang/go",
       "description": "The Go programming language",
-      "stars": 139752,
+      "stars": 139486,
       "language": "Go",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2014-08-19",
-      "previous_rank": 25
+      "previous_rank": 23
     },
     {
-      "rank": 24,
+      "rank": 23,
       "full_name": "excalidraw/excalidraw",
       "url": "https://github.com/excalidraw/excalidraw",
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "stars": 136875,
+      "stars": 136933,
       "language": "TypeScript",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2020-01-02",
-      "previous_rank": 26
+      "previous_rank": 24
     },
     {
-      "rank": 25,
+      "rank": 24,
       "full_name": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 133089,
+      "stars": 133339,
       "language": "Rust",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2020-09-28",
-      "previous_rank": 28
+      "previous_rank": 25
     },
     {
-      "rank": 26,
+      "rank": 25,
       "full_name": "krahets/hello-algo",
       "url": "https://github.com/krahets/hello-algo",
       "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
-      "stars": 133038,
+      "stars": 133080,
       "language": "Python",
       "updated_at": "2026-12-01",
       "created_at": "2022-11-04",
+      "previous_rank": 26
+    },
+    {
+      "rank": 26,
+      "full_name": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "stars": 128921,
+      "language": "Go",
+      "updated_at": "2026-12-05",
+      "created_at": "2014-06-06",
       "previous_rank": 27
     },
     {
       "rank": 27,
-      "full_name": "kubernetes/kubernetes",
-      "url": "https://github.com/kubernetes/kubernetes",
-      "description": "Production-Grade Container Scheduling and Management",
-      "stars": 129210,
-      "language": "Go",
-      "updated_at": "2026-12-04",
-      "created_at": "2014-06-06",
-      "previous_rank": 29
-    },
-    {
-      "rank": 28,
       "full_name": "react/react-native",
       "url": "https://github.com/react/react-native",
       "description": "A framework for building native applications using React",
-      "stars": 127039,
+      "stars": 127051,
       "language": "C++",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2015-01-09",
-      "previous_rank": 30
+      "previous_rank": 28
     },
     {
-      "rank": 29,
+      "rank": 28,
       "full_name": "electron/electron",
       "url": "https://github.com/electron/electron",
       "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "stars": 124305,
+      "stars": 124326,
       "language": "C++",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2013-04-12",
-      "previous_rank": 31
+      "previous_rank": 29
     },
     {
-      "rank": 30,
+      "rank": 29,
       "full_name": "nodejs/node",
       "url": "https://github.com/nodejs/node",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 123850,
+      "stars": 123575,
       "language": "JavaScript",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2014-11-26",
-      "previous_rank": 32
+      "previous_rank": 30
     },
     {
-      "rank": 31,
+      "rank": 30,
       "full_name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
       "description": "Empowering everyone to build reliable and efficient software.",
-      "stars": 122611,
+      "stars": 122371,
       "language": "Rust",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2010-06-16",
-      "previous_rank": 33
+      "previous_rank": 31
     },
     {
-      "rank": 32,
+      "rank": 31,
       "full_name": "2dust/v2rayN",
       "url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stars": 122069,
+      "stars": 122192,
       "language": "C#",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2019-07-30",
-      "previous_rank": 34
+      "previous_rank": 32
     },
     {
-      "rank": 33,
+      "rank": 32,
       "full_name": "godotengine/godot",
       "url": "https://github.com/godotengine/godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-      "stars": 121432,
+      "stars": 121525,
       "language": "C++",
       "updated_at": "2026-12-03",
       "created_at": "2014-01-04",
-      "previous_rank": 35
+      "previous_rank": 33
     },
     {
-      "rank": 34,
+      "rank": 33,
       "full_name": "sherlock-project/sherlock",
       "url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
-      "stars": 120855,
+      "stars": 121230,
       "language": "Python",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2018-12-24",
-      "previous_rank": 37
+      "previous_rank": 34
     },
     {
-      "rank": 35,
+      "rank": 34,
       "full_name": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
-      "stars": 120828,
+      "stars": 120889,
       "language": "TypeScript",
       "updated_at": "2026-12-04",
       "created_at": "2022-02-03",
+      "previous_rank": 35
+    },
+    {
+      "rank": 35,
+      "full_name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "stars": 120365,
+      "language": "JavaScript",
+      "updated_at": "2026-12-05",
+      "created_at": "2010-03-23",
       "previous_rank": 36
     },
     {
       "rank": 36,
-      "full_name": "mrdoob/three.js",
-      "url": "https://github.com/mrdoob/three.js",
-      "description": "JavaScript 3D Library.",
-      "stars": 120231,
-      "language": "JavaScript",
-      "updated_at": "2026-12-04",
-      "created_at": "2010-03-23",
-      "previous_rank": 38
-    },
-    {
-      "rank": 37,
       "full_name": "jaywcjlove/awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "stars": 120171,
+      "stars": 120263,
       "language": "Swift",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2016-07-17",
-      "previous_rank": 39
+      "previous_rank": 37
     },
     {
-      "rank": 38,
+      "rank": 37,
       "full_name": "tauri-apps/tauri",
       "url": "https://github.com/tauri-apps/tauri",
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "stars": 113513,
+      "stars": 113567,
       "language": "Rust",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2019-07-13",
-      "previous_rank": 40
+      "previous_rank": 38
     },
     {
-      "rank": 39,
+      "rank": 38,
       "full_name": "microsoft/TypeScript",
       "url": "https://github.com/microsoft/TypeScript",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 111992,
+      "stars": 111998,
       "language": "Go",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2014-06-17",
-      "previous_rank": 41
+      "previous_rank": 39
     },
     {
-      "rank": 40,
+      "rank": 39,
       "full_name": "fatedier/frp",
       "url": "https://github.com/fatedier/frp",
       "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-      "stars": 110996,
+      "stars": 111026,
       "language": "Go",
       "updated_at": "2026-12-01",
       "created_at": "2015-12-21",
-      "previous_rank": 42
+      "previous_rank": 40
     },
     {
-      "rank": 41,
+      "rank": 40,
       "full_name": "axios/axios",
       "url": "https://github.com/axios/axios",
       "description": "Promise based HTTP client for the browser and node.js",
-      "stars": 109532,
+      "stars": 109537,
       "language": "JavaScript",
       "updated_at": "2026-12-04",
       "created_at": "2014-08-18",
-      "previous_rank": 43
+      "previous_rank": 41
     },
     {
-      "rank": 42,
+      "rank": 41,
       "full_name": "ruanyf/weekly",
       "url": "https://github.com/ruanyf/weekly",
       "description": "科技爱好者周刊，每周五发布",
-      "stars": 109227,
+      "stars": 109326,
       "language": "Unknown",
       "updated_at": "2026-12-04",
       "created_at": "2018-10-13",
-      "previous_rank": 44
+      "previous_rank": 42
     },
     {
-      "rank": 43,
+      "rank": 42,
       "full_name": "denoland/deno",
       "url": "https://github.com/denoland/deno",
       "description": "A modern runtime for JavaScript and TypeScript.",
-      "stars": 109133,
+      "stars": 109126,
       "language": "Rust",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-04",
       "created_at": "2018-05-15",
-      "previous_rank": 45
+      "previous_rank": 43
     },
     {
-      "rank": 44,
+      "rank": 43,
       "full_name": "microsoft/terminal",
       "url": "https://github.com/microsoft/terminal",
       "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-      "stars": 105593,
+      "stars": 105595,
       "language": "C++",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2017-08-11",
-      "previous_rank": 46
+      "previous_rank": 44
     },
     {
-      "rank": 45,
+      "rank": 44,
       "full_name": "fastapi/fastapi",
       "url": "https://github.com/fastapi/fastapi",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "stars": 105237,
+      "stars": 105261,
       "language": "Python",
-      "updated_at": "2026-12-03",
+      "updated_at": "2026-12-05",
       "created_at": "2018-12-08",
-      "previous_rank": null
+      "previous_rank": 45
     }
   ],
   "fresh_repositories": [
@@ -543,9 +532,9 @@
       "full_name": "storytold/photocraft",
       "url": "https://github.com/storytold/photocraft",
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "stars": 82895,
+      "stars": 83095,
       "language": "Rust",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2026-09-30"
     },
     {
@@ -553,7 +542,7 @@
       "full_name": "eternity4719/HowToLiveBetter",
       "url": "https://github.com/eternity4719/HowToLiveBetter",
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
-      "stars": 78421,
+      "stars": 78521,
       "language": "HTML",
       "updated_at": "2026-11-30",
       "created_at": "2026-09-07"
@@ -563,9 +552,9 @@
       "full_name": "boykopovar/AnyPS5",
       "url": "https://github.com/boykopovar/AnyPS5",
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-      "stars": 63713,
+      "stars": 63754,
       "language": "C++",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2026-08-03"
     },
     {
@@ -573,7 +562,7 @@
       "full_name": "Yuan1z0825/nature-skills",
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "description": "符合nature论文学术表达和科研绘图的Skill",
-      "stars": 56082,
+      "stars": 56213,
       "language": "Python",
       "updated_at": "2026-12-04",
       "created_at": "2026-04-24"
@@ -583,7 +572,7 @@
       "full_name": "JustVugg/colibri",
       "url": "https://github.com/JustVugg/colibri",
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "stars": 54581,
+      "stars": 54875,
       "language": "C",
       "updated_at": "2026-12-03",
       "created_at": "2026-07-01"
@@ -593,9 +582,9 @@
       "full_name": "storytold/craft-anything",
       "url": "https://github.com/storytold/craft-anything",
       "description": "Craft Anything: understand how any software works, and craft your own.",
-      "stars": 48224,
+      "stars": 48942,
       "language": "Rust",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2026-10-31"
     },
     {
@@ -603,37 +592,37 @@
       "full_name": "anthropics/financial-services",
       "url": "https://github.com/anthropics/financial-services",
       "description": "",
-      "stars": 41666,
+      "stars": 41689,
       "language": "Python",
       "updated_at": "2026-11-30",
       "created_at": "2026-02-23"
     },
     {
       "rank": 8,
-      "full_name": "block/buzz",
-      "url": "https://github.com/block/buzz",
-      "description": "A hive mind communication platform",
-      "stars": 37910,
-      "language": "Rust",
-      "updated_at": "2026-12-04",
-      "created_at": "2026-03-06"
-    },
-    {
-      "rank": 9,
       "full_name": "webadderallorg/Recordly",
       "url": "https://github.com/webadderallorg/Recordly",
       "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
-      "stars": 37895,
+      "stars": 37957,
       "language": "TypeScript",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2026-03-12"
+    },
+    {
+      "rank": 9,
+      "full_name": "block/buzz",
+      "url": "https://github.com/block/buzz",
+      "description": "A hive mind communication platform",
+      "stars": 37927,
+      "language": "Rust",
+      "updated_at": "2026-12-05",
+      "created_at": "2026-03-06"
     },
     {
       "rank": 10,
       "full_name": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
       "description": "Free and open-source macOS menu bar toolkit.",
-      "stars": 37432,
+      "stars": 37555,
       "language": "Swift",
       "updated_at": "2026-12-04",
       "created_at": "2026-06-12"
@@ -643,7 +632,7 @@
       "full_name": "NandhaKishorM/laya",
       "url": "https://github.com/NandhaKishorM/laya",
       "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-      "stars": 36168,
+      "stars": 36195,
       "language": "Python",
       "updated_at": "2026-12-02",
       "created_at": "2026-09-18"
@@ -653,7 +642,7 @@
       "full_name": "xai-org/x-algorithm",
       "url": "https://github.com/xai-org/x-algorithm",
       "description": "Algorithm powering the For You feed on X",
-      "stars": 34549,
+      "stars": 34570,
       "language": "Rust",
       "updated_at": "2026-12-04",
       "created_at": "2026-01-19"
@@ -663,9 +652,9 @@
       "full_name": "KnifeLemon/Filee",
       "url": "https://github.com/KnifeLemon/Filee",
       "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-      "stars": 33713,
+      "stars": 34059,
       "language": "C#",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "created_at": "2026-09-29"
     },
     {
@@ -673,20 +662,10 @@
       "full_name": "baidu/Unlimited-OCR",
       "url": "https://github.com/baidu/Unlimited-OCR",
       "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
-      "stars": 33097,
+      "stars": 33151,
       "language": "Python",
       "updated_at": "2026-12-02",
       "created_at": "2026-06-18"
-    },
-    {
-      "rank": 15,
-      "full_name": "floci-io/floci",
-      "url": "https://github.com/floci-io/floci",
-      "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-      "stars": 32321,
-      "language": "Java",
-      "updated_at": "2026-12-04",
-      "created_at": "2026-02-18"
     }
   ]
 }
