@@ -47,54 +47,55 @@ feeds the [New &amp; rising](#-new--rising) section.
 ## Trending non-AI repositories
 
 <!-- TRENDING:START -->
-*Last updated: **2026-12-16 16:11 UTC** — repos with >100 stars, active in the last 7 days, no AI keywords detected.*
+*Last updated: **2026-12-17 11:50 UTC** — repos with >100 stars, active in the last 7 days, no AI keywords detected.*
 
 | # | Change | Repository | ⭐ Stars | Language | Description |
 |--:|:------:|------------|--------:|----------|-------------|
-| 1 | — | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,116 | Python | A collective list of free APIs |
-| 2 | — | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,326 | TypeScript | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| 3 | — | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,870 | Python | :books: Freely available programming books |
-| 4 | — | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373,926 | TypeScript | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| 5 | — | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 346,777 | Unknown | A list of Free Software network services and web applications which can be hosted on your own servers |
-| 6 | — | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 340,462 | Python | The definitive list that answers "I want to do X in Python, which tool should I use?" |
-| 7 | — | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,658 | Python | Curated list of project-based tutorials |
-| 8 | — | [torvalds/linux](https://github.com/torvalds/linux) | 256,952 | C | Linux kernel source tree |
-| 9 | — | [react/react](https://github.com/react/react) | 251,431 | JavaScript | The library for web and native user interfaces. |
-| 10 | ↑ 1 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 216,000 | Python | A feature-rich command-line audio/video downloader |
-| 11 | ↑ 2 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 199,895 | Go | A curated list of awesome Go frameworks, libraries and software |
-| 12 | ↑ 2 | [microsoft/vscode](https://github.com/microsoft/vscode) | 194,413 | TypeScript | Visual Studio Code |
-| 13 | ↑ 2 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,248 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git… |
-| 14 | ↑ 2 | [flutter/flutter](https://github.com/flutter/flutter) | 181,635 | Dart | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
-| 15 | ↑ 2 | [github/gitignore](https://github.com/github/gitignore) | 176,553 | Unknown | A collection of useful .gitignore templates |
-| 16 | ↑ 2 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,205 | JavaScript | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. |
-| 17 | ↑ 2 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 165,116 | TypeScript | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
-| 18 | ↑ 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158,283 | C | Display and control your Android device |
-| 19 | ↑ 2 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 146,922 | TypeScript | Collection of publicly available IPTV channels from all over the world |
-| 20 | ↑ 2 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 145,692 | HTML | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
-| 21 | ↑ 2 | [vercel/next.js](https://github.com/vercel/next.js) | 144,050 | JavaScript | The React Framework |
-| 22 | ↑ 2 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142,411 | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
-| 23 | ↑ 2 | [golang/go](https://github.com/golang/go) | 138,293 | Go | The Go programming language |
-| 24 | ↑ 2 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,540 | TypeScript | Virtual whiteboard for sketching hand-drawn like diagrams |
-| 25 | ↑ 2 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 135,775 | Rust | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
-| 26 | ↑ 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,725 | Go | Production-Grade Container Scheduling and Management |
-| 27 | ↑ 2 | [react/react-native](https://github.com/react/react-native) | 127,141 | C++ | A framework for building native applications using React |
-| 28 | ↑ 2 | [electron/electron](https://github.com/electron/electron) | 124,368 | C++ | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS |
-| 29 | ↑ 3 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123,127 | Python | Hunt down social media accounts by username across social networks |
-| 30 | ↑ 3 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,969 | C# | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
-| 31 | — | [nodejs/node](https://github.com/nodejs/node) | 122,515 | JavaScript | Node.js JavaScript runtime ✨🐢🚀✨ |
-| 32 | ↑ 3 | [godotengine/godot](https://github.com/godotengine/godot) | 122,267 | C++ | Godot Engine – Multi-platform 2D and 3D game engine |
-| 33 | ↑ 3 | [immich-app/immich](https://github.com/immich-app/immich) | 121,606 | TypeScript | High performance self-hosted photo and video management solution. |
-| 34 | — | [rust-lang/rust](https://github.com/rust-lang/rust) | 121,572 | Rust | Empowering everyone to build reliable and efficient software. |
-| 35 | ↑ 2 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | 121,380 | JavaScript | JavaScript 3D Library. |
-| 36 | ↑ 2 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121,091 | Swift |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy s… |
-| 37 | ↑ 2 | [d3/d3](https://github.com/d3/d3) | 114,143 | Shell | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
-| 38 | ↑ 2 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,712 | Rust | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. |
-| 39 | ↑ 2 | [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 112,445 | Shell | Papers from the computer science community to read and discuss. |
-| 40 | ↑ 2 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,063 | Go | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
-| 41 | ↑ 2 | [fatedier/frp](https://github.com/fatedier/frp) | 111,172 | Go | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
-| 42 | ↑ 2 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 110,269 | Unknown | 科技爱好者周刊，每周五发布 |
-| 43 | ↑ 2 | [axios/axios](https://github.com/axios/axios) | 109,439 | JavaScript | Promise based HTTP client for the browser and node.js |
-| 44 | ↑ 2 | [denoland/deno](https://github.com/denoland/deno) | 109,144 | Rust | A modern runtime for JavaScript and TypeScript. |
+| 1 | — | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,233 | Python | A collective list of free APIs |
+| 2 | — | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,320 | TypeScript | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| 3 | — | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,915 | Python | :books: Freely available programming books |
+| 4 | — | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373,969 | TypeScript | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| 5 | — | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 347,023 | Unknown | A list of Free Software network services and web applications which can be hosted on your own servers |
+| 6 | ↑ 1 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,743 | Python | Curated list of project-based tutorials |
+| 7 | ↑ 1 | [torvalds/linux](https://github.com/torvalds/linux) | 257,039 | C | Linux kernel source tree |
+| 8 | ↑ 1 | [react/react](https://github.com/react/react) | 251,454 | JavaScript | The library for web and native user interfaces. |
+| 9 | ↑ 1 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 216,170 | Python | A feature-rich command-line audio/video downloader |
+| 10 | ↑ 1 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 200,039 | Go | A curated list of awesome Go frameworks, libraries and software |
+| 11 | ↑ 1 | [microsoft/vscode](https://github.com/microsoft/vscode) | 194,448 | TypeScript | Visual Studio Code |
+| 12 | ↑ 1 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,292 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git… |
+| 13 | ↑ 1 | [flutter/flutter](https://github.com/flutter/flutter) | 181,656 | Dart | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
+| 14 | ↑ 1 | [github/gitignore](https://github.com/github/gitignore) | 176,554 | Unknown | A collection of useful .gitignore templates |
+| 15 | ↑ 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,209 | JavaScript | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. |
+| 16 | ↑ 1 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 165,341 | TypeScript | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
+| 17 | ↑ 1 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158,367 | C | Display and control your Android device |
+| 18 | ↑ 1 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 146,979 | TypeScript | Collection of publicly available IPTV channels from all over the world |
+| 19 | ↑ 1 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 145,786 | HTML | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
+| 20 | ↑ 1 | [vercel/next.js](https://github.com/vercel/next.js) | 144,066 | JavaScript | The React Framework |
+| 21 | NEW | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 144,004 | TypeScript | Curated coding interview preparation materials for busy software engineers |
+| 22 | — | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142,454 | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
+| 23 | — | [golang/go](https://github.com/golang/go) | 138,314 | Go | The Go programming language |
+| 24 | — | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,574 | TypeScript | Virtual whiteboard for sketching hand-drawn like diagrams |
+| 25 | — | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 135,954 | Rust | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
+| 26 | NEW | [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133,277 | Python | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| 27 | ↓ 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,756 | Go | Production-Grade Container Scheduling and Management |
+| 28 | ↓ 1 | [react/react-native](https://github.com/react/react-native) | 127,144 | C++ | A framework for building native applications using React |
+| 29 | ↓ 1 | [electron/electron](https://github.com/electron/electron) | 124,382 | C++ | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| 30 | ↓ 1 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123,232 | Python | Hunt down social media accounts by username across social networks |
+| 31 | ↓ 1 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | 123,028 | C# | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
+| 32 | ↓ 1 | [nodejs/node](https://github.com/nodejs/node) | 122,539 | JavaScript | Node.js JavaScript runtime ✨🐢🚀✨ |
+| 33 | ↓ 1 | [godotengine/godot](https://github.com/godotengine/godot) | 122,319 | C++ | Godot Engine – Multi-platform 2D and 3D game engine |
+| 34 | ↓ 1 | [immich-app/immich](https://github.com/immich-app/immich) | 121,677 | TypeScript | High performance self-hosted photo and video management solution. |
+| 35 | ↓ 1 | [rust-lang/rust](https://github.com/rust-lang/rust) | 121,612 | Rust | Empowering everyone to build reliable and efficient software. |
+| 36 | ↓ 1 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | 121,456 | JavaScript | JavaScript 3D Library. |
+| 37 | ↓ 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121,144 | Swift |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy s… |
+| 38 | ↓ 1 | [d3/d3](https://github.com/d3/d3) | 114,147 | Shell | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
+| 39 | ↓ 1 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,750 | Rust | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. |
+| 40 | ↓ 1 | [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 112,467 | Shell | Papers from the computer science community to read and discuss. |
+| 41 | ↓ 1 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,067 | Go | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
+| 42 | ↓ 1 | [fatedier/frp](https://github.com/fatedier/frp) | 111,185 | Go | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
+| 43 | ↓ 1 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 110,341 | Unknown | 科技爱好者周刊，每周五发布 |
+| 44 | ↓ 1 | [axios/axios](https://github.com/axios/axios) | 109,451 | JavaScript | Promise based HTTP client for the browser and node.js |
+| 45 | ↓ 1 | [denoland/deno](https://github.com/denoland/deno) | 109,142 | Rust | A modern runtime for JavaScript and TypeScript. |
 
 *Change = positions moved in this list since the previous update; NEW = not in the previous update.*
 <!-- TRENDING:END -->
@@ -107,17 +108,18 @@ the long-established giants.
 <!-- FRESH:START -->
 | # | Repository | ⭐ Stars | Language | Created | Description |
 |--:|------------|--------:|----------|---------|-------------|
-| 1 | [storytold/photocraft](https://github.com/storytold/photocraft) | 84,757 | Rust | 2026-09-30 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
-| 2 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 63,958 | C++ | 2026-08-03 | Tool for automatic PS5 executables porting to Linux and Windows |
-| 3 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 57,400 | Python | 2026-04-24 | 符合nature论文学术表达和科研绘图的Skill |
-| 4 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 56,759 | C | 2026-07-01 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from N… |
-| 5 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 53,259 | Rust | 2026-10-31 | Craft Anything: understand how any software works, and craft your own. |
-| 6 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 38,977 | Swift | 2026-06-12 | Free and open-source macOS menu bar toolkit. |
-| 7 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,480 | TypeScript | 2026-03-12 | Create polished demo videos without editing skills. Mac/Windows/Linux |
-| 8 | [block/buzz](https://github.com/block/buzz) | 38,127 | Rust | 2026-03-06 | A hive mind communication platform |
-| 9 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 36,968 | C# | 2026-09-29 | Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audi… |
-| 10 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,393 | Python | 2026-09-18 | Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ langu… |
-| 11 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | 34,812 | Rust | 2026-01-19 | Algorithm powering the For You feed on X |
+| 1 | [storytold/photocraft](https://github.com/storytold/photocraft) | 84,884 | Rust | 2026-09-30 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
+| 2 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 63,965 | C++ | 2026-08-03 | Tool for automatic PS5 executables porting to Linux and Windows |
+| 3 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 57,481 | Python | 2026-04-24 | 符合nature论文学术表达和科研绘图的Skill |
+| 4 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 56,903 | C | 2026-07-01 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from N… |
+| 5 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 53,522 | Rust | 2026-10-31 | Craft Anything: understand how any software works, and craft your own. |
+| 6 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 39,051 | Swift | 2026-06-12 | Free and open-source macOS menu bar toolkit. |
+| 7 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,508 | TypeScript | 2026-03-12 | Create polished demo videos without editing skills. Mac/Windows/Linux |
+| 8 | [block/buzz](https://github.com/block/buzz) | 38,143 | Rust | 2026-03-06 | A hive mind communication platform |
+| 9 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 37,176 | C# | 2026-09-29 | Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audi… |
+| 10 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,402 | Python | 2026-09-18 | Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ langu… |
+| 11 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | 34,829 | Rust | 2026-01-19 | Algorithm powering the For You feed on X |
+| 12 | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 33,688 | Python | 2026-06-18 | Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. |
 <!-- FRESH:END -->
 
 ## Trending by language
@@ -127,62 +129,63 @@ the long-established giants.
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,326 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373,926 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 194,413 | Visual Studio Code |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 165,116 | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
-| [iptv-org/iptv](https://github.com/iptv-org/iptv) | 146,922 | Collection of publicly available IPTV channels from all over the world |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,540 | Virtual whiteboard for sketching hand-drawn like diagrams |
-| [immich-app/immich](https://github.com/immich-app/immich) | 121,606 | High performance self-hosted photo and video management solution. |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,320 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373,969 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 194,448 | Visual Studio Code |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 165,341 | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
+| [iptv-org/iptv](https://github.com/iptv-org/iptv) | 146,979 | Collection of publicly available IPTV channels from all over the world |
+| [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 144,004 | Curated coding interview preparation materials for busy software engineers |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,574 | Virtual whiteboard for sketching hand-drawn like diagrams |
+| [immich-app/immich](https://github.com/immich-app/immich) | 121,677 | High performance self-hosted photo and video management solution. |
 
 ### JavaScript
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [react/react](https://github.com/react/react) | 251,431 | The library for web and native user interfaces. |
-| [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,205 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. |
-| [vercel/next.js](https://github.com/vercel/next.js) | 144,050 | The React Framework |
-| [nodejs/node](https://github.com/nodejs/node) | 122,515 | Node.js JavaScript runtime ✨🐢🚀✨ |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 121,380 | JavaScript 3D Library. |
-| [axios/axios](https://github.com/axios/axios) | 109,439 | Promise based HTTP client for the browser and node.js |
+| [react/react](https://github.com/react/react) | 251,454 | The library for web and native user interfaces. |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,209 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. |
+| [vercel/next.js](https://github.com/vercel/next.js) | 144,066 | The React Framework |
+| [nodejs/node](https://github.com/nodejs/node) | 122,539 | Node.js JavaScript runtime ✨🐢🚀✨ |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 121,456 | JavaScript 3D Library. |
+| [axios/axios](https://github.com/axios/axios) | 109,451 | Promise based HTTP client for the browser and node.js |
 
 ### Python
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,116 | A collective list of free APIs |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,870 | :books: Freely available programming books |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 340,462 | The definitive list that answers "I want to do X in Python, which tool should I use?" |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,658 | Curated list of project-based tutorials |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 216,000 | A feature-rich command-line audio/video downloader |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123,127 | Hunt down social media accounts by username across social networks |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,233 | A collective list of free APIs |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,915 | :books: Freely available programming books |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,743 | Curated list of project-based tutorials |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 216,170 | A feature-rich command-line audio/video downloader |
+| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133,277 | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123,232 | Hunt down social media accounts by username across social networks |
 
 ### Go
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 199,895 | A curated list of awesome Go frameworks, libraries and software |
-| [golang/go](https://github.com/golang/go) | 138,293 | The Go programming language |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,725 | Production-Grade Container Scheduling and Management |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,063 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
-| [fatedier/frp](https://github.com/fatedier/frp) | 111,172 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 200,039 | A curated list of awesome Go frameworks, libraries and software |
+| [golang/go](https://github.com/golang/go) | 138,314 | The Go programming language |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,756 | Production-Grade Container Scheduling and Management |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,067 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
+| [fatedier/frp](https://github.com/fatedier/frp) | 111,185 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
 
 ### Rust
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 135,775 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,572 | Empowering everyone to build reliable and efficient software. |
-| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,712 | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. |
-| [denoland/deno](https://github.com/denoland/deno) | 109,144 | A modern runtime for JavaScript and TypeScript. |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 135,954 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,612 | Empowering everyone to build reliable and efficient software. |
+| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,750 | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. |
+| [denoland/deno](https://github.com/denoland/deno) | 109,142 | A modern runtime for JavaScript and TypeScript. |
 
 ### C
 
 | Repository | ⭐ Stars | Description |
 |------------|--------:|-------------|
-| [torvalds/linux](https://github.com/torvalds/linux) | 256,952 | Linux kernel source tree |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158,283 | Display and control your Android device |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142,411 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,039 | Linux kernel source tree |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158,367 | Display and control your Android device |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142,454 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
 <!-- BY_LANGUAGE:END -->
 
 ## 🔍 How the filter works
